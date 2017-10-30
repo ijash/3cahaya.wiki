@@ -7,6 +7,7 @@ https://www.youtube.com/watch?v=pxyctY4X9pc
 http://cse.unl.edu/~sscott/ShowFiles/SQL/CheatSheet/SQLCheatSheet.html
 3. Bikin Filter search table: https://www.youtube.com/watch?v=Uq4v-bIDAIk
 4. Gui Flat design : https://www.youtube.com/watch?v=ZegZxFwgTYs
+5. Filter Function : https://www.youtube.com/watch?v=TfuC_bxwr3w
 
 
 
