@@ -1,4 +1,4 @@
-List tutor kita!
+## List tutor kita!
 
 
 1. Bikin sortir table:
@@ -12,5 +12,6 @@ http://cse.unl.edu/~sscott/ShowFiles/SQL/CheatSheet/SQLCheatSheet.html
 
 
 
-additional:
+**Additional:**
+
 jTable complete tutor: https://www.youtube.com/watch?v=yJUQshXN_EY&list=PLfBjz1j1UV9lTl5P0UAH0YXyjXfcWlnF6
