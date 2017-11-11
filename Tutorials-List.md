@@ -8,7 +8,8 @@ http://cse.unl.edu/~sscott/ShowFiles/SQL/CheatSheet/SQLCheatSheet.html
 3. Bikin Filter search table: https://www.youtube.com/watch?v=Uq4v-bIDAIk
 4. Gui Flat design : https://www.youtube.com/watch?v=ZegZxFwgTYs
 5. Filter Function : https://www.youtube.com/watch?v=TfuC_bxwr3w
-6. Search on key: https://www.youtube.com/watch?v=2nk4rZgqdu0
+6. Search on keyPress: https://www.youtube.com/watch?v=2nk4rZgqdu0
+7. filter data mysql table in swing : https://www.youtube.com/watch?v=i9_Kx_79RWo
 
 
 
