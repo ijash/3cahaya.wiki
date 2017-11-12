@@ -11,7 +11,7 @@ http://cse.unl.edu/~sscott/ShowFiles/SQL/CheatSheet/SQLCheatSheet.html
 6. Search on keyPress: https://www.youtube.com/watch?v=2nk4rZgqdu0
 7. filter data mysql table in swing : https://www.youtube.com/watch?v=i9_Kx_79RWo
 8. sql conn lengkap: https://youtu.be/Nj76fBhfCxE
-
+9. sql auto increment using letters and numbers: https://stackoverflow.com/questions/14680122/how-to-auto-increment-id-numbers-with-letters-and-numbers
 
 
 
