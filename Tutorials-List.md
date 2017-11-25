@@ -16,7 +16,7 @@ http://cse.unl.edu/~sscott/ShowFiles/SQL/CheatSheet/SQLCheatSheet.html
 10, edit,update,delete record di tabel: https://www.youtube.com/watch?v=QKsfHqu4Pps&t=5s & https://www.youtube.com/watch?v=WIMojkwMTa0&t=2s
 
 11.tablemodel guide:  https://www.thoughtco.com/defaulttablemodel-overview-2033890
-
+12. Resultset: https://stackoverflow.com/questions/867194/java-resultset-how-to-check-if-there-are-any-results
 
 **Additional:**
 
